@@ -100,6 +100,33 @@ python app.py
 - **Data / ML** — CSV profiler, AutoML classifier, regression explorer, data visualizer.
 - **Cybersecurity / Utilities** — password strength, hashing, regex tester, encoding toolkit.
 
+## 🧠 Models used & credits
+These Spaces are **demos built on existing open models and libraries** — no model in this repo
+was trained or fine-tuned here. Credit goes to the original authors on the Hugging Face Hub.
+
+| Space | Pretrained model / library |
+|-------|----------------------------|
+| `01-sentiment-analyzer` | `distilbert-base-uncased-finetuned-sst-2-english` |
+| `02-text-summarizer` | `sshleifer/distilbart-cnn-12-6` |
+| `03-ner-highlighter` | `dslim/bert-base-NER` |
+| `04-emotion-detector` | `j-hartmann/emotion-english-distilroberta-base` |
+| `05-question-answering` | `distilbert-base-cased-distilled-squad` |
+| `06-word-predictor` | `distilroberta-base` |
+| `07-zero-shot-classifier` | `valhalla/distilbart-mnli-12-1` |
+| `08-content-moderation` | `unitary/toxic-bert` |
+| `09-translator` | `Helsinki-NLP/opus-mt-en-{ar,de,es,fr,hi}` |
+| `10-semantic-similarity` | `sentence-transformers/all-MiniLM-L6-v2` |
+| `11-language-detector` | `langdetect` library |
+| `13-keyword-extractor` | scikit-learn |
+| `15-image-classifier` | `google/vit-base-patch16-224` |
+| `16-image-captioning` | `nlpconnect/vit-gpt2-image-captioning` |
+| `17-background-remover` | `rembg` (U²-Net) |
+| `21-speech-to-text` | `openai/whisper-base` |
+| `22-text-to-speech` | `gTTS` |
+
+The remaining Spaces (readability, text stats, colour palette, ASCII art, QR codes, data/ML
+tools and security utilities) are plain Python with no pretrained model.
+
 ## ⚠️ Responsible use
 The cybersecurity utilities are **defensive/educational**. The content-moderation Space is a
 human-in-the-loop aid, not an automatic gatekeeper. Models may carry biases from their training data.
